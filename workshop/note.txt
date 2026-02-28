@@ -1,0 +1,18 @@
+# < > <= >= == !=   relational
+# and or not  logical
+# assignment operator =  += -=
+
+list it is mutable,used in python instead of array
+[],() can be used
+ a=[] empty list
+ b=[3,4,5,6]
+c=list(b)
+
+append to last position 
+pop removes the last element
+pop(2) remiove the elemnt at index 2
+
+
+for sum of elements either use for loop or sum
+eg a=[2,3,4]
+sum(a)
